@@ -1,8 +1,8 @@
 # verbose waffle echo lab
-> about the app.
+> a static front end web app via GCP
 
-check out my app: https://garfield.barrycumbie.com 
+- production app: [https://garfield.barrycumbie.com](https://garfield.barrycumbie.com)
+- GCP IP address: 136.71.106.146
+- GitHub repository: [https://github.com/barrycumbie/verbose-waffle-echo-lab](https://github.com/barrycumbie/verbose-waffle-echo-lab)) 
+- GitHub profile: [https://github.com/barrycumbie](https://github.com/barrycumbie)
 
-[repo](repo url) 
-
-by [barry](https://github.com/barrycumbie)
